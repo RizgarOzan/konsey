@@ -53,4 +53,8 @@ Skill sadece sen `/konsey` yazınca çalışıyor (`disable-model-invocation: tr
 - Brief'te önceki kararlar geçince konsey onlara uyma eğiliminde olabilir. Henüz izliyorum.
 - Prompt'lar İngilizce, ajanlar da brief hangi dildeyse o dilde cevap veriyor. Ama danışmanların son satırları ve hakimin alan adları Türkçe sabit.
 
-Bir "idea roast council" şablonundan yola çıkıp kendi kullanımıma göre değiştirdim.
+Fikir, "idea roast council" denen danışman kurulu kurgusundan geliyor. Prompt'ları kendim yazdım.
+
+## Lisans
+
+MIT, bkz. [LICENSE](LICENSE).
