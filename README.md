@@ -4,6 +4,8 @@ Claude Code için küçük bir karar konseyi. Bir fikri, planı ya da iki seçen
 
 Ben bunu projelerimden hangisine zaman ayıracağıma karar verirken kullanıyorum.
 
+**Durum:** küçük, kişisel bir deney. Repoda `/konsey` skill'i (`skills/konsey/SKILL.md`), beş ajan tanımı (`agents/`) ve boş bir karar günlüğü şablonu (`wiki/konsey.md`) var; kod, test ya da CI yok. Hepsi Markdown prompt'tur. Ayrıntılı sınırlar aşağıda, "Bilinen eksikler" bölümünde.
+
 ## Kim ne yapıyor
 
 | Ajan | Görevi | Araçları |
